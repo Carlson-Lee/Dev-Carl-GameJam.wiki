@@ -1,17 +1,17 @@
-# Welcome to the Brain Game wiki!
+** Welcome to the Brain Game wiki!**
 
-Project Overview:
+# Project Overview:
 
-Roles and Responsibilities:
+# Roles and Responsibilities:
 
-Development Timeline:
+# Development Timeline:
 
-Technical Stack:
+# Technical Stack:
 
-Communication Channels:
+# Communication Channels:
 
-Progress Tracking:
+# Progress Tracking:
 
-Documentation Standards:
+# Documentation Standards:
 
-Testing Plan:
+# Testing Plan:
